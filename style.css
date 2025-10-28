@@ -1,0 +1,557 @@
+
+/* Reset CSS dasar untuk memastikan tampilan konsisten di berbagai browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ini penting agar padding dan border tidak menambah lebar/tinggi elemen */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Mengatur jenis font */
+    line-height: 1.6; /* Mengatur jarak antar baris */
+    color: #333; /* Warna teks utama */
+    background-color: #f4f4f4; /* Warna latar belakang halaman */
+    margin: 20px; /* Jarak dari tepi browser */
+}
+
+header {
+    background-color: #0056b3; /* Warna biru gelap */
+    color: #fff; /* Warna teks putih */
+    padding: 1em 0; /* Padding atas-bawah dan kiri-kanan */
+    text-align: center; /* Teks di tengah */
+    border-radius: 8px; /* Sudut sedikit membulat */
+    margin-bottom: 20px; /* Jarak bawah header */
+}
+
+header h1 {
+    margin-bottom: 0.5em; /* Jarak bawah judul */
+}
+
+nav ul {
+    list-style: none; /* Menghilangkan bullet point dari daftar */
+}
+
+nav ul li {
+    display: inline; /* Membuat item menu sejajar */
+    margin: 0 15px; /* Jarak antar item menu */
+}
+
+nav a {
+    color: #fff; /* Warna tautan putih */
+    text-decoration: none; /* Menghilangkan garis bawah tautan */
+    font-weight: bold; /* Teks tebal */
+}
+
+nav a:hover {
+    text-decoration: underline; /* Garis bawah muncul saat kursor di atas tautan */
+}
+
+main {
+    max-width: 800px; /* Lebar maksimal konten */
+    margin: 0 auto; /* Menengahkan konten */
+    background-color: #fff; /* Latar belakang konten putih */
+    padding: 20px; /* Padding di dalam konten */
+    border-radius: 8px; /* Sudut membulat */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efek bayangan ringan */
+}
+
+section {
+    margin-bottom: 30px; /* Jarak antar setiap bagian (section) */
+    padding-bottom: 20px; /* Padding bawah setiap section */
+    border-bottom: 1px solid #eee; /* Garis tipis di bawah setiap section */
+}
+
+section:last-child {
+    border-bottom: none; /* Menghilangkan garis di section terakhir */
+}
+
+h2 {
+    color: #0056b3; /* Warna biru gelap untuk judul H2 */
+    margin-bottom: 15px; /* Jarak bawah judul H2 */
+    border-bottom: 2px solid #007bff; /* Garis bawah biru */
+    padding-bottom: 5px; /* Padding agar garis tidak terlalu mepet teks */
+}
+
+.post {
+    background-color: #f9f9f9; /* Latar belakang untuk setiap artikel */
+    border: 1px solid #ddd; /* Garis pinggir artikel */
+    padding: 15px; /* Padding di dalam artikel */
+    margin-bottom: 20px; /* Jarak antar artikel */
+    border-radius: 5px; /* Sudut artikel membulat */
+}
+
+.post h3 {
+    color: #004085; /* Warna judul artikel */
+    margin-bottom: 10px;
+}
+
+.post .meta-info {
+    font-size: 0.9em; /* Ukuran font lebih kecil */
+    color: #777; /* Warna abu-abu */
+    margin-bottom: 10px;
+}
+
+.post p {
+    margin-bottom: 10px;
+}
+
+.read-more {
+    display: inline-block; /* Agar bisa diberi padding */
+    background-color: #007bff; /* Warna biru untuk tombol "Baca Selengkapnya" */
+    color: #fff; /* Teks putih */
+    padding: 8px 15px; /* Padding tombol */
+    text-decoration: none; /* Hilangkan garis bawah */
+    border-radius: 5px; /* Sudut tombol membulat */
+    transition: background-color 0.3s ease; /* Efek transisi saat hover */
+}
+
+.read-more:hover {
+    background-color: #0056b3; /* Warna biru lebih gelap saat hover */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #333; /* Latar belakang footer gelap */
+    color: #fff; /* Teks putih */
+    border-radius: 8px; /* Sudut membulat */
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Styling untuk daftar kontak */
+#kontak ul {
+    list-style: none; /* Hilangkan bullet */
+    margin-left: 0;
+    padding-left: 0;
+}
+
+#kontak li {
+    margin-bottom: 5px;
+}
+
+#kontak a {
+    color: #007bff; /* Warna biru untuk tautan kontak */
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    text-decoration: underline;
+}
+/* ========================================================= */
+/* BAGIAN RESPONSIVITAS (MEDIA QUERIES) */
+/* Style ini hanya akan diterapkan jika lebar layar maksimal 600px (layar HP) */
+/* ========================================================= */
+@media (max-width: 600px) {
+
+    /* 1. Atur lebar konten utama agar penuh */
+    main {
+        max-width: 100%; /* Lebar konten menjadi 100% dari layar */
+        margin: 10px;    /* Memberi jarak 10px dari tepi layar HP */
+        padding: 10px;
+        box-shadow: none; /* Menghilangkan bayangan agar lebih rapi di HP */
+    }
+    
+    /* 2. Mengubah Navigasi (Menu) dari Horizontal ke Vertikal */
+    nav ul li {
+        display: block;  /* Membuat setiap item menu berada di baris baru (vertikal) */
+        margin: 5px 0;   /* Memberi sedikit jarak atas dan bawah antar menu */
+    }
+    
+    /* 3. Menyesuaikan padding header agar tidak terlalu besar */
+    header {
+        padding: 1em 5px; 
+    }
+
+    /* 4. Menyesuaikan margin body */
+    body {
+        margin: 0; /* Hilangkan margin di body agar konten memenuhi layar */
+    }
+
+    /* 5. Mengatur font size agar tidak terlalu kecil */
+    h1 {
+        font-size: 1.8em; /* Sedikit memperkecil font H1 */
+    }
+    
+    /* 6. Mengatur gambar profil agar di tengah di HP */
+    .gambar-profil {
+        margin: 0 auto 15px auto; /* Membuat gambar profil di tengah */
+    }
+}
+/* Style untuk Daftar Isi di Halaman Artikel */
+.daftar-isi {
+    border: 1px solid #ddd; /* Garis pinggir tipis */
+    background-color: #f0f8ff; /* Latar belakang biru muda */
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.daftar-isi p {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #0056b3;
+}
+
+.daftar-isi ul {
+    list-style: none; /* Hilangkan bullet point */
+    padding-left: 0;
+}
+
+.daftar-isi li {
+    margin-bottom: 5px;
+}
+
+.repan-pintar{
+    
+}
+
+.pan {
+    font-weight: bold;
+}
+/* Style untuk ikon di tautan kembali ke Beranda */
+.ikon-kembali {
+    font-size: 1.1em; /* Sedikit lebih besar dari teks */
+    color: #cc0000;  /* Beri warna merah agar menonjol */
+    margin-right: 5px; /* Jarak antara ikon dan teks */
+    vertical-align: middle; /* Menyelaraskan ikon dengan teks */
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 10px;
+    padding: 24px;
+    max-width: 720px;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin: 12px auto;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    line-height: 1.6;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gmb {
+    height: 400px;
+}
+
+/* Memberi efek 'tekan' pada tombol dan tautan yang dapat diklik */
+a:active, 
+button:active {
+    transform: scale(0.98); /* Sedikit menyusut 2% */
+    transition: transform 0.1s ease-out; /* Transisi yang sangat cepat */
+}
+
+/* Opsional: Efek tekan khusus pada tombol "Baca Selengkapnya" */
+.read-more-button {
+    transition: all 0.2s; /* Tambahkan transisi agar halus */
+}
+
+.read-more-button:active {
+    transform: translateY(1px); /* Tertekan ke bawah */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); /* Bayangan menyusut */
+}
+
+/* ========================================================= */
+/* ANIMASI PERGANTIAN HALAMAN (PAGE TRANSITION) */
+/* ========================================================= */
+
+.transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #e3e3e3; /* Ganti dengan warna aksen blog Anda */
+    z-index: 9999; 
+    transform: translateX(-100%); /* Sembunyikan di luar layar kiri */
+    pointer-events: none; /* Memungkinkan pengguna mengklik elemen di bawah overlay saat tidak aktif */
+}
+
+/* Definisi Keyframes untuk gerakan slide */
+@keyframes slideIn {
+    0% { transform: translateX(-100%); } /* Mulai dari kiri luar */
+    50% { transform: translateX(0); }    /* Menutupi seluruh layar */
+    100% { transform: translateX(100%); } /* Berakhir di kanan luar */
+}
+
+/* Class yang akan dipicu JavaScript saat tautan diklik */
+.slide-active {
+    /* Gunakan fungsi cubic-bezier untuk gerakan yang dramatis dan mulus */
+    animation: slideIn 0.75s cubic-bezier(0.77, 0, 0.175, 1) forwards; 
+}
+
+
+/* Mengubah tampilan scrollbar hanya pada Chrome/Safari */
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: transparent;
+}
+
+/* Track (Jalur) scrollbar */
+::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Latar belakang track terang */
+    border-radius: 10px;
+}
+
+/* Thumb (Penggeser) scrollbar */
+::-webkit-scrollbar-thumb {
+    background: #1abc9c; /* Warna aksen Cyan */
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #16a085; /* Sedikit lebih gelap saat hover */
+}
+
+/* DARK MODE Scrollbar */
+body.dark-mode ::-webkit-scrollbar-track {
+    background: #2e2e2e; 
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background: #3498db; /* Ganti ke aksen biru saat dark mode */
+}
+
+/* ========================================================= */
+/* GALERI LAPTOP: GRID DAN CARD STYLE */
+/* ========================================================= */
+
+/* Container Galeri menggunakan Grid */
+.galeri-grid {
+    display: grid;
+    /* Membuat kolom responsif: minimal 280px per kolom */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px; /* Jarak antar Card */
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px; /* Batasi lebar untuk tampilan desktop */
+}
+
+/* Style setiap Card */
+.galeri-card {
+    background: #ffffff;
+    border-radius: 10px;
+    /* Bayangan yang elegan */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeri-card:hover {
+    transform: translateY(-8px); /* Efek terangkat lebih dramatis */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.galeri-card img {
+    width: 100%;
+    height: 200px; /* Tinggi seragam agar rapi */
+    object-fit: cover; /* Memastikan gambar tetap proporsional */
+    display: block;
+    transition: transform 0.4s;
+}
+
+/* Hover Zoom pada Gambar */
+.galeri-card:hover img {
+    transform: scale(1.05);
+}
+
+.galeri-card figcaption {
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #4a4a4a; 
+}
+
+/* Dark Mode untuk Galeri */
+body.dark-mode .galeri-card {
+    background: #2e2e2e;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .galeri-card figcaption {
+    color: #f1f1f1;
+}
+
+/* Responsif: Di layar kecil, Card mengisi penuh lebar */
+@media (max-width: 600px) {
+    .galeri-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+/* ========================================================= */
+/* TOMBOL BACK TO TOP MELAYANG (Perbaikan) */
+/* ========================================================= */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #3498db; 
+    color: white;
+    padding: 12px 15px;
+    border-radius: 50%; 
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    
+    /* MODIFIKASI INI */
+    opacity: 0; /* Sembunyikan secara default */
+    transform: translateY(100px); /* Tambahkan sedikit dorongan ke bawah saat tersembunyi */
+    transition: opacity 0.4s ease, transform 0.4s ease; /* Transisi utama */
+    pointer-events: none; /* Penting: agar tidak menghalangi klik di bawahnya saat tersembunyi */
+    z-index: 9000;
+}
+
+/* Class baru untuk menampilkan tombol */
+.back-to-top.show {
+    opacity: 1;
+    transform: translateY(0); /* Kembali ke posisi semula */
+    pointer-events: auto; /* Memungkinkan tombol diklik */
+}
+
+.back-to-top:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px); /* Tetap pertahankan efek hover */
+}
+/* ... Style Dark Mode juga disesuaikan untuk menggunakan opacity dan class .show ... */
+
+
+/* ========================================================= */
+/* ANIMASI HOVER PADA JUDUL ARTIKEL */
+/* ========================================================= */
+h2, h3 {
+    transition: text-shadow 0.3s ease-out, color 0.3s ease-out;
+}
+
+/* Efek Shadow Halus saat Hover */
+h2:hover, h3:hover {
+    color: #1abc9c; /* Ubah ke warna aksen */
+    text-shadow: 0 0 5px rgba(26, 188, 156, 0.5); /* Bayangan neon halus */
+}
+
+/* DARK MODE Adjustment */
+body.dark-mode h2:hover, body.dark-mode h3:hover {
+    color: #3498db;
+    text-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+
+/* ========================================================= */
+/* VISUAL AURA CONTAINER & FLOATING ANIMATION (REVISI PERBAIKAN) */
+/* ========================================================= */
+
+#visual-aura-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    /* PENTING: Gunakan z-index yang sangat rendah agar di belakang konten, tapi di atas background. */
+    /* Jika body/html Anda punya background-color, ini bisa jadi masalah. */
+    z-index: -9999; 
+}
+
+.aura-element {
+    position: absolute;
+    border-radius: 50%;
+    /* MENINGKATKAN OPACITY agar lebih terlihat */
+    opacity: 0.3; 
+    
+    /* MENINGKATKAN BLUR (kadang blur perlu nilai yang sangat besar) */
+    filter: blur(80px); 
+    -webkit-filter: blur(80px); 
+    
+    transition: background-color 0.5s;
+}
+
+/* Penataan dan Warna Aksen (Pertahankan yang sudah ada) */
+.a1 {
+    width: 300px; height: 300px; /* Sedikit dibesarkan */
+    background-color: #3498db; 
+    top: 5%; left: 8%;
+    animation: floatMove 15s infinite alternate ease-in-out;
+}
+
+.a2 {
+    width: 220px; height: 220px;
+    background-color: #1abc9c; 
+    bottom: 15%; right: 10%;
+    animation: floatMove 20s infinite alternate-reverse ease-in-out;
+}
+
+.a3 {
+    width: 400px; height: 400px;
+    background-color: #e74c3c; 
+    top: 45%; left: 75%;
+    animation: floatMove 25s infinite alternate ease-in-out;
+}
+/* Keyframes floatMove tetap sama */
+@keyframes floatMove {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    100% { transform: translate(30px, 40px) rotate(10deg); } 
+}
+
+/* Dark Mode Adjustment: Opacity disesuaikan */
+body.dark-mode .aura-element {
+    opacity: 0.2; /* Dibuat sedikit lebih terlihat di Dark Mode */
+    background-color: #3498db; /* Semua menggunakan warna biru agar serasi */
+}
+
+
+/* ========================================================= */
+/* PARTICLES NETWORK EFFECT */
+/* ========================================================= */
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    /* Z-index harus lebih rendah dari aura, atau sama */
+    z-index: -10000; 
+    background-color: transparent; /* Pastikan ini transparan agar konten terlihat */
+    pointer-events: none;
+}
+
+
+/* ========================================================= */
+/* KEYFRAMES UNTUK GERAKAN PARTIKEL */
+/* ========================================================= */
+
+@keyframes moveParticle {
+    0% { transform: translate(0, 0); }
+    100% { 
+        /* Pergeseran lambat yang menutupi setengah layar */
+        transform: translate(50vw, 50vh); 
+    } 
+}
+
+/* Style agar dot partikel tidak terlihat saat tidak diperlukan */
+.particle-dot {
+    opacity: 0.7;
+    transition: background-color 0.3s;
+}
+
+/* Dark Mode Adjustment */
+body.dark-mode .particle-dot {
+    background: rgba(52, 152, 219, 0.7); /* Warna biru di Dark Mode */
+}
